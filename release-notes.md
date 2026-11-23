@@ -13,6 +13,38 @@ Swedish glossary: use *registrera* / *tidsregistrering* (not *spåra*) and
 
 ---
 
+## 1.11.1 — Android 17, and a newer toolchain
+
+No feature changes. The app now targets Android 17 (API 37), and builds with
+Kotlin 2.4.21 — which also clears a build-cache vulnerability in the Kotlin
+toolchain (CVE-2026-53914; build-time only, never in the app) — along with
+newer Compose, AGP, Lifecycle and Robolectric. A few unused strings were
+removed and compiler deprecations cleared.
+
+### English (`en-US`)
+
+```
+What's new in 1.11.1
+
+• Updated for Android 17.
+• Library and build tool updates for stability and security.
+
+Thanks for testing! Please report anything that looks off.
+```
+
+### Swedish (`sv-SE`)
+
+```
+Nyheter i 1.11.1
+
+• Uppdaterad för Android 17.
+• Uppdaterade bibliotek och byggverktyg för stabilitet och säkerhet.
+
+Tack för att du testar! Rapportera gärna om något ser fel ut.
+```
+
+---
+
 ## 1.11.0 — past midnight, and the month's edges
 
 A session that ran past midnight could not be added or edited — its end landed
