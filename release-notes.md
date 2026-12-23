@@ -13,6 +13,42 @@ Swedish glossary: use *registrera* / *tidsregistrering* (not *spåra*) and
 
 ---
 
+## 1.11.2 — backup on time, and a slimmer Tracker
+
+Automatic backup could fire well before its set time: a backup run restarted
+by the system queued a second next run, and that one counted its delay from
+when the first finished. The Tracker's back-to-today button moved from a row of
+its own into the day header, Settings no longer scrolls when everything fits,
+and the build moved to Kotlin 2.5 with newer libraries.
+
+### English (`en-US`)
+
+```
+What's new in 1.11.2
+
+• Fixed: automatic backup could run earlier than the time you set.
+• Timer: the Today button now sits in the day header next to Settings, instead of taking a row of its own.
+• Settings no longer scrolls when everything already fits.
+• Library and build tool updates.
+
+Thanks for testing! Please report anything that looks off.
+```
+
+### Swedish (`sv-SE`)
+
+```
+Nyheter i 1.11.2
+
+• Åtgärdat: automatisk säkerhetskopiering kunde köras tidigare än den inställda tiden.
+• Timer: knappen Idag sitter nu i dagens rubrik bredvid Inställningar, i stället för på en egen rad.
+• Inställningar scrollar inte längre när allt redan får plats.
+• Uppdaterade bibliotek och byggverktyg.
+
+Tack för att du testar! Rapportera gärna om något ser fel ut.
+```
+
+---
+
 ## 1.11.1 — Android 17, and a newer toolchain
 
 No feature changes. The app now targets Android 17 (API 37), and builds with
